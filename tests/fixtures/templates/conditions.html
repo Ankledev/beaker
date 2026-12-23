@@ -1,0 +1,3 @@
+{{if role == "admin"}}A{{elif role == "user"}}U{{else}}G{{endif}}
+{{if role}}{{if role != other}}different{{else}}same{{endif}}{{else}}empty{{endif}}
+{{if exists role}}present{{endif}}{{if not exists role}}absent{{endif}}
